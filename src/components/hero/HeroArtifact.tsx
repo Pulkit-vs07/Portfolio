@@ -1,5 +1,9 @@
+import { Suspense, lazy } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { JarvisCoreCanvas } from './JarvisCoreCanvas';
+
+const JarvisCoreCanvas = lazy(() =>
+  import('./JarvisCoreCanvas').then((m) => ({ default: m.JarvisCoreCanvas }))
+);
 
 /**
  * Interactive JARVIS-inspired Holographic Intelligence Core.
@@ -23,9 +27,11 @@ export function HeroArtifact() {
         aria-hidden="true"
       />
 
-      {/* WebGL 3D Holographic Core */}
+      {/* Lazy-loaded WebGL 3D Holographic Core */}
       <div className="relative z-10 h-full w-full">
-        <JarvisCoreCanvas reducedMotion={prefersReduced} />
+        <Suspense fallback={null}>
+          <JarvisCoreCanvas reducedMotion={prefersReduced} />
+        </Suspense>
       </div>
     </motion.div>
   );

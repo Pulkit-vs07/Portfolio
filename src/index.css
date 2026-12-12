@@ -35,16 +35,12 @@
   }
 }
 
-/* Native Scrollspy support + IntersectionObserver fallback */
-.archive-nav-links {
-  scroll-target-group: auto;
-}
-
-.archive-nav-link:is(:target-current, .target-current) {
+/* Active navigation state synchronized via IntersectionObserver */
+.archive-nav-link.target-current {
   color: var(--accent-blue);
 }
 
-.archive-nav-link:is(:target-current, .target-current)::after {
+.archive-nav-link.target-current::after {
   transform: scaleX(1);
 }
 

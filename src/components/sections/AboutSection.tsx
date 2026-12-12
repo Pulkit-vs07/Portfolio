@@ -1,4 +1,4 @@
-import portraitImg from '../../assets/pulkit-portrait.jpg';
+import portraitImg from '../../assets/pulkit-portrait.webp';
 import { PROFILE } from '../../data/profile';
 import { Reveal } from '../animations/Reveal';
 import { SectionIndex } from '../ui/SectionIndex';
