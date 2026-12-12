@@ -1,12 +1,12 @@
 import type { ProjectCaseStudy } from '../types/portfolio';
 
-import dumeChatImg from '../assets/dume/dume-chat.jpg';
-import dumeDocumentsImg from '../assets/dume/dume-documents.jpg';
-import dumeSettingsImg from '../assets/dume/dume-settings-llm.jpg';
+import dumeChatImg from '../assets/dume/dume-chat.png';
+import dumeDocumentsImg from '../assets/dume/dume-documents.png';
+import dumeSettingsImg from '../assets/dume/dume-settings-llm.png';
 
-import aurafitDashboardImg from '../assets/aurafit/aurafit-dashboard.jpg';
+import aurafitDashboardImg from '../assets/aurafit/aurafit-dashboard.png';
 import aurafitNutritionImg from '../assets/aurafit/aurafit-nutrition-overview.png';
-import aurafitPlanImg from '../assets/aurafit/aurafit-fitness-plan.jpg';
+import aurafitPlanImg from '../assets/aurafit/aurafit-fitness-plan.png';
 import aurafitCoachImg from '../assets/aurafit/aurafit-ai-coach.png';
 import aurafitWorkoutImg from '../assets/aurafit/aurafit-workout-session.png';
 
