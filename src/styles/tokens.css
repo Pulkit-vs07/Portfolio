@@ -1,0 +1,43 @@
+:root {
+  /* Light Editorial Archive Surface */
+  --bg-primary: #F5F2EB;
+  --bg-elevated: #FAF8F4;
+  --bg-secondary: #EAE6DC;
+  --bg-nav: rgba(245, 242, 235, 0.88);
+
+  /* Typography */
+  --text-primary: #141619;
+  --text-secondary: #4A515E;
+  --text-muted: #68707E;
+
+  /* Restrained Electric Blue & Cool Metallic Accents */
+  --accent-blue: #1D4ED8;
+  --accent-blue-hover: #1E40AF;
+  --accent-blue-soft: rgba(29, 78, 216, 0.08);
+  --accent-steel: #64748B;
+  --accent-status: #15803D;
+
+  /* Hairlines & Surfaces */
+  --border-hairline: rgba(20, 22, 25, 0.12);
+  --border-strong: rgba(20, 22, 25, 0.24);
+  --glass-surface: rgba(250, 248, 244, 0.72);
+
+  /* Selective Dark Showcase Surfaces */
+  --dark-bg: #0B0E14;
+  --dark-surface: #121722;
+  --dark-surface-elevated: #171E2C;
+  --dark-text: #F3F5F8;
+  --dark-text-secondary: #B0B8C5;
+  --dark-text-muted: #7C8698;
+  --dark-accent-ice: #8CCBFF;
+  --dark-accent-emerald: #4ADE80;
+  --dark-border: rgba(243, 245, 248, 0.13);
+
+  /* Typography Families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

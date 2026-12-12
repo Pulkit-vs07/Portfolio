@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-label {
+    font-family: var(--font-mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+}
+
+/* Native Scrollspy support + IntersectionObserver fallback */
+.archive-nav-links {
+  scroll-target-group: auto;
+}
+
+.archive-nav-link:is(:target-current, .target-current) {
+  color: var(--accent-blue);
+}
+
+.archive-nav-link:is(:target-current, .target-current)::after {
+  transform: scaleX(1);
+}
+
+/* Subtle architectural grid texture */
+.archive-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(20, 22, 25, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 22, 25, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.dark-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(243, 245, 248, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 245, 248, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Hero 3D Sculpture motion — opted in only when reduced-motion is not requested */
+@keyframes armillary-outer {
+  0% {
+    transform: rotateX(64deg) rotateY(-12deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(64deg) rotateY(-12deg) rotateZ(360deg);
+  }
+}
+
+@keyframes armillary-mid {
+  0% {
+    transform: rotateX(22deg) rotateY(58deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(22deg) rotateY(58deg) rotateZ(0deg);
+  }
+}
+
+@keyframes armillary-inner {
+  0% {
+    transform: rotateX(-48deg) rotateY(28deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(-48deg) rotateY(28deg) rotateZ(360deg);
+  }
+}
+
+@keyframes sculpture-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shadow-breathe {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: scaleX(0.88) scaleY(0.88);
+    opacity: 0.14;
+  }
+}
+
+.sculpture-ring-outer {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: armillary-outer 26s linear infinite;
+  }
+}
+
+.sculpture-ring-mid {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: armillary-mid 20s linear infinite;
+  }
+}
+
+.sculpture-ring-inner {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: armillary-inner 16s linear infinite;
+  }
+}
+
+.sculpture-float {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: sculpture-float 6.5s ease-in-out infinite;
+  }
+}
+
+.sculpture-shadow {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: shadow-breathe 6.5s ease-in-out infinite;
+  }
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 3px;
+}
